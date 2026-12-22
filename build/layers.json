@@ -1,0 +1,14 @@
+{
+  "_comment": "Which part of the stack each project belongs to, top to bottom. Projects not listed here are placed by language, using 'default'.",
+  "default": {"TypeScript": "Web libraries", "*": "Build and dev tools"},
+  "layers": [
+    {"name": "Web libraries", "collapse": 6, "repos": []},
+    {"name": "Desktop", "repos": ["vim/vim", "mpv-player/mpv", "transmission/transmission", "wxWidgets/wxWidgets", "wezterm/wezterm", "gitui-org/gitui", "WayfireWM/wayfire"]},
+    {"name": "Build and dev tools", "repos": ["ninja-build/ninja", "uncrustify/uncrustify", "redhat-et/ripwire", "jj-vcs/jj", "astral-sh/uv", "prettier/prettier", "rollup/plugins", "stryker-mutator/stryker-js", "coder/coder"]},
+    {"name": "Data and formats", "repos": ["tarantool/tarantool", "libarchive/libarchive", "assimp/assimp", "strukturag/libheif", "libsndfile/libsndfile", "OSGeo/PROJ", "qdrant/qdrant", "risingwavelabs/risingwave", "apache/datafusion-ballista", "pandas-dev/pandas", "pgsty/silo", "fsouza/fake-gcs-server", "duckdb/duckdb", "redis/redis"]},
+    {"name": "Network and crypto", "repos": ["openssl/openssl", "eclipse-mosquitto/mosquitto", "pocoproject/poco", "Mbed-TLS/mbedtls", "nghttp2/nghttp2", "libssh2/libssh2", "cloudflare/pingora", "golang/crypto", "golang/net", "curl/curl", "strongswan/strongswan", "zeek/zeek"]},
+    {"name": "Languages and runtimes", "repos": ["php/php-src", "erlang/otp", "golang/go", "rust-lang/rust", "denoland/deno", "python/cpython", "libuv/libuv"]},
+    {"name": "Operating system", "repos": ["ostreedev/ostree", "bootc-dev/bootc", "bytecodealliance/rustix", "systemd/systemd", "containers/crun", "uutils/coreutils", "cloud-hypervisor/cloud-hypervisor"]},
+    {"name": "Compiler, GPU, robot", "repos": ["llvm/llvm-project", "ggml-org/llama.cpp", "wpilibsuite/allwpilib", "pytorch/pytorch", "verilator/verilator"]}
+  ]
+}

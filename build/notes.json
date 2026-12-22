@@ -1,0 +1,22 @@
+{
+  "pocoproject/poco#5926": "Fix a buffer overflow when reading an IP address from a binary stream",
+  "uncrustify/uncrustify#4848": "Stop the assignment-spacing rule from firing next to a parenthesis",
+  "WayfireWM/wayfire#3258": "One helper header for including config.h, replacing copies across the tree",
+  "wpilibsuite/allwpilib#9783": "Fix odometry start-up and top turning speed in the differential-drive robot example",
+  "jj-vcs/jj#10992": "Fix a panic when snapshotting an edited conflict",
+  "bytecodealliance/rustix#1774": "Don't panic when querying a lock held by an open file description",
+  "pgsty/silo#370": "Honour destination conditions on S3 CopyObject",
+  "kobaltedev/kobalte#946": "Escape item keys in selection queries",
+  "kobaltedev/kobalte#947": "Ctrl+A in a combobox selects the text, not every option",
+  "ggml-org/llama.cpp#33475": "Add the backward pass for sigmoid on CUDA",
+  "llvm/llvm-project#255068": "Fix a Reassociate crash when factoring out a negated NaN",
+  "llvm/llvm-project#255057": "Respect input denormal mode when folding maths-library calls",
+  "openssl/openssl#34508": "Recompute unused bits when clearing a bit past the end of a BIT STRING",
+  "php/php-src#26314": "Run the finally block even when a VM interrupt throws on entry",
+  "vim/vim#22277": "Fix a hang when recalling \":set key=\" from history",
+  "mpv-player/mpv#19000": "Skip the refresh seek when the demuxer is still at the start",
+  "eclipse-mosquitto/mosquitto#3881": "Fix a use after free in the dynamic-security getGroup response",
+  "transmission/transmission#9342": "Stop reported speeds growing without bound after the clock moves back",
+  "ninja-build/ninja#2918": "Treat only -1 from Stat() as an error when making directories",
+  "assimp/assimp#7200": "Fix a double free when an X3D coordinate index is rejected"
+}

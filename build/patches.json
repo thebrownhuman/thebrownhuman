@@ -1,0 +1,1002 @@
+[
+ {
+  "repo": "apache/datafusion-ballista",
+  "stars": 2000,
+  "number": 2995,
+  "title": "Share the lost executor stage reset between the execution graphs",
+  "url": "https://github.com/apache/datafusion-ballista/pull/2995",
+  "merged": false,
+  "date": "2026-12-01",
+  "language": "Rust"
+ },
+ {
+  "repo": "assimp/assimp",
+  "stars": 13000,
+  "number": 7183,
+  "title": "STEP: fix signed overflow reading the most negative integer",
+  "url": "https://github.com/assimp/assimp/pull/7183",
+  "merged": false,
+  "date": "2026-12-16",
+  "language": "C / C++"
+ },
+ {
+  "repo": "assimp/assimp",
+  "stars": 13000,
+  "number": 7200,
+  "title": "X3D: fix double free when a coordIndex is rejected",
+  "url": "https://github.com/assimp/assimp/pull/7200",
+  "merged": false,
+  "date": "2026-12-22",
+  "language": "C / C++"
+ },
+ {
+  "repo": "astral-sh/uv",
+  "stars": 94000,
+  "number": 23492,
+  "title": "Add `--path` and `--url` to `uv add`",
+  "url": "https://github.com/astral-sh/uv/pull/23492",
+  "merged": false,
+  "date": "2026-12-01",
+  "language": "Rust"
+ },
+ {
+  "repo": "aurelia/aurelia",
+  "stars": 2000,
+  "number": 2631,
+  "title": "fix(kernel): reset singleton resolving state and track every disposable resolver",
+  "url": "https://github.com/aurelia/aurelia/pull/2631",
+  "merged": false,
+  "date": "2026-12-22",
+  "language": "TypeScript"
+ },
+ {
+  "repo": "aurelia/aurelia",
+  "stars": 2000,
+  "number": 2632,
+  "title": "fix(runtime): don't rerun an expression observer after its last subscriber left",
+  "url": "https://github.com/aurelia/aurelia/pull/2632",
+  "merged": false,
+  "date": "2026-12-22",
+  "language": "TypeScript"
+ },
+ {
+  "repo": "aurelia/aurelia",
+  "stars": 2000,
+  "number": 2633,
+  "title": "fix(expression-parser): parse exponent number literals and \\uXXXX escapes",
+  "url": "https://github.com/aurelia/aurelia/pull/2633",
+  "merged": false,
+  "date": "2026-12-22",
+  "language": "TypeScript"
+ },
+ {
+  "repo": "aurelia/aurelia",
+  "stars": 2000,
+  "number": 2634,
+  "title": "fix(i18n): read uf() separators from formatToParts",
+  "url": "https://github.com/aurelia/aurelia/pull/2634",
+  "merged": false,
+  "date": "2026-12-22",
+  "language": "TypeScript"
+ },
+ {
+  "repo": "bootc-dev/bootc",
+  "stars": 2000,
+  "number": 2782,
+  "title": "blockdev: Probe with blkid whenever lsblk leaves partition types unset",
+  "url": "https://github.com/bootc-dev/bootc/pull/2782",
+  "merged": false,
+  "date": "2026-12-21",
+  "language": "Rust"
+ },
+ {
+  "repo": "bootc-dev/bootc",
+  "stars": 2000,
+  "number": 2783,
+  "title": "composefs: Keep the digest out of Type 1 entry file names",
+  "url": "https://github.com/bootc-dev/bootc/pull/2783",
+  "merged": false,
+  "date": "2026-12-21",
+  "language": "Rust"
+ },
+ {
+  "repo": "bytecodealliance/rustix",
+  "stars": 2000,
+  "number": 1774,
+  "title": "fix(process): don't panic in fcntl_getlk on an OFD lock",
+  "url": "https://github.com/bytecodealliance/rustix/pull/1774",
+  "merged": true,
+  "date": "2026-12-21",
+  "language": "Rust"
+ },
+ {
+  "repo": "clauderic/dnd-kit",
+  "stars": 18000,
+  "number": 2246,
+  "title": "fix(dom): handle reversed vertical scroll origins in scroll bounds",
+  "url": "https://github.com/clauderic/dnd-kit/pull/2246",
+  "merged": false,
+  "date": "2026-12-22",
+  "language": "TypeScript"
+ },
+ {
+  "repo": "clauderic/dnd-kit",
+  "stars": 18000,
+  "number": 2247,
+  "title": "fix(dom): scale transform matrix translation by the CSS scale property",
+  "url": "https://github.com/clauderic/dnd-kit/pull/2247",
+  "merged": false,
+  "date": "2026-12-22",
+  "language": "TypeScript"
+ },
+ {
+  "repo": "cloudflare/pingora",
+  "stars": 28000,
+  "number": 1214,
+  "title": "Document that custom_l4 is not part of the reuse key",
+  "url": "https://github.com/cloudflare/pingora/pull/1214",
+  "merged": false,
+  "date": "2026-12-16",
+  "language": "Rust"
+ },
+ {
+  "repo": "coder/coder",
+  "stars": 18000,
+  "number": 33596,
+  "title": "fix(site/src/modules/resources): show an empty state for agents with no logs",
+  "url": "https://github.com/coder/coder/pull/33596",
+  "merged": false,
+  "date": "2026-12-16",
+  "language": "TypeScript"
+ },
+ {
+  "repo": "denoland/deno",
+  "stars": 109000,
+  "number": 37266,
+  "title": "fix(ext/node): only require read permission for node:wasi preopens",
+  "url": "https://github.com/denoland/deno/pull/37266",
+  "merged": false,
+  "date": "2026-12-02",
+  "language": "Rust"
+ },
+ {
+  "repo": "denoland/deno",
+  "stars": 109000,
+  "number": 37376,
+  "title": "fix(ext/web): keep a message queued before MessagePort.start() for receiveMessageOnPort",
+  "url": "https://github.com/denoland/deno/pull/37376",
+  "merged": false,
+  "date": "2026-12-16",
+  "language": "Rust"
+ },
+ {
+  "repo": "dexie/Dexie.js",
+  "stars": 15000,
+  "number": 2388,
+  "title": "fix(where-clause): merge all overlapping ranges in inAnyRange()",
+  "url": "https://github.com/dexie/Dexie.js/pull/2388",
+  "merged": false,
+  "date": "2026-12-22",
+  "language": "TypeScript"
+ },
+ {
+  "repo": "eclipse-mosquitto/mosquitto",
+  "stars": 12000,
+  "number": 3881,
+  "title": "Dynsec: Fix use after free in getGroup response",
+  "url": "https://github.com/eclipse-mosquitto/mosquitto/pull/3881",
+  "merged": false,
+  "date": "2026-12-16",
+  "language": "C / C++"
+ },
+ {
+  "repo": "eclipse-mosquitto/mosquitto",
+  "stars": 12000,
+  "number": 3882,
+  "title": "Return send quota of dropped oversize outgoing messages",
+  "url": "https://github.com/eclipse-mosquitto/mosquitto/pull/3882",
+  "merged": false,
+  "date": "2026-12-16",
+  "language": "C / C++"
+ },
+ {
+  "repo": "ekalinin/sitemap.js",
+  "stars": 2000,
+  "number": 562,
+  "title": "fix: read <expires> in the sitemap parser",
+  "url": "https://github.com/ekalinin/sitemap.js/pull/562",
+  "merged": false,
+  "date": "2026-12-22",
+  "language": "TypeScript"
+ },
+ {
+  "repo": "ekalinin/sitemap.js",
+  "stars": 2000,
+  "number": 563,
+  "title": "fix: escape tabs and line breaks that XML readers would change",
+  "url": "https://github.com/ekalinin/sitemap.js/pull/563",
+  "merged": false,
+  "date": "2026-12-22",
+  "language": "TypeScript"
+ },
+ {
+  "repo": "erlang/otp",
+  "stars": 12000,
+  "number": 12376,
+  "title": "erts: Keep exit_status when a write to the port program fails",
+  "url": "https://github.com/erlang/otp/pull/12376",
+  "merged": false,
+  "date": "2026-12-08",
+  "language": "C / C++"
+ },
+ {
+  "repo": "erlang/otp",
+  "stars": 12000,
+  "number": 12377,
+  "title": "Stop dropping a SIGTERM that arrives during boot",
+  "url": "https://github.com/erlang/otp/pull/12377",
+  "merged": false,
+  "date": "2026-12-08",
+  "language": "C / C++"
+ },
+ {
+  "repo": "feathersjs/feathers",
+  "stars": 15000,
+  "number": 3764,
+  "title": "fix(adapter-commons): compare null and undefined as equal in the sorter",
+  "url": "https://github.com/feathersjs/feathers/pull/3764",
+  "merged": false,
+  "date": "2026-12-22",
+  "language": "TypeScript"
+ },
+ {
+  "repo": "fsouza/fake-gcs-server",
+  "stars": 2000,
+  "number": 2465,
+  "title": "Accept batch requests with parts that have no body",
+  "url": "https://github.com/fsouza/fake-gcs-server/pull/2465",
+  "merged": false,
+  "date": "2026-12-01",
+  "language": "Go"
+ },
+ {
+  "repo": "fsouza/fake-gcs-server",
+  "stars": 2000,
+  "number": 2466,
+  "title": "Honor preconditions on object reads",
+  "url": "https://github.com/fsouza/fake-gcs-server/pull/2466",
+  "merged": false,
+  "date": "2026-12-01",
+  "language": "Go"
+ },
+ {
+  "repo": "ggml-org/llama.cpp",
+  "stars": 140000,
+  "number": 33475,
+  "title": "CUDA: add SIGMOID_BACK",
+  "url": "https://github.com/ggml-org/llama.cpp/pull/33475",
+  "merged": false,
+  "date": "2026-12-01",
+  "language": "C / C++"
+ },
+ {
+  "repo": "gitui-org/gitui",
+  "stars": 23000,
+  "number": 3076,
+  "title": "fix: abort when opening the log of another user's repository with more than 32 packs",
+  "url": "https://github.com/gitui-org/gitui/pull/3076",
+  "merged": false,
+  "date": "2026-12-22",
+  "language": "Rust"
+ },
+ {
+  "repo": "golang/crypto",
+  "stars": 3000,
+  "number": 405,
+  "title": "ssh: clamp the peer's MaxPacketSize to the transport packet limit",
+  "url": "https://github.com/golang/crypto/pull/405",
+  "merged": false,
+  "date": "2026-12-16",
+  "language": "Go"
+ },
+ {
+  "repo": "golang/go",
+  "stars": 138000,
+  "number": 84120,
+  "title": "net/http: don't fail a request whose body is closed after ContentLength bytes",
+  "url": "https://github.com/golang/go/pull/84120",
+  "merged": false,
+  "date": "2026-12-16",
+  "language": "Go"
+ },
+ {
+  "repo": "golang/go",
+  "stars": 138000,
+  "number": 84121,
+  "title": "math/big: don't report an underflow to zero as exact in Rat.Float32/64",
+  "url": "https://github.com/golang/go/pull/84121",
+  "merged": false,
+  "date": "2026-12-16",
+  "language": "Go"
+ },
+ {
+  "repo": "golang/net",
+  "stars": 3000,
+  "number": 295,
+  "title": "http2/hpack: accept two table size updates at the start of a block",
+  "url": "https://github.com/golang/net/pull/295",
+  "merged": false,
+  "date": "2026-12-16",
+  "language": "Go"
+ },
+ {
+  "repo": "gpac/mp4box.js",
+  "stars": 2000,
+  "number": 607,
+  "title": "fix: load files with no stts box or with iloc items missing from iinf",
+  "url": "https://github.com/gpac/mp4box.js/pull/607",
+  "merged": false,
+  "date": "2026-12-22",
+  "language": "TypeScript"
+ },
+ {
+  "repo": "jest-community/jest-extended",
+  "stars": 2000,
+  "number": 1048,
+  "title": "fix: recognise Dates from another realm in date matchers",
+  "url": "https://github.com/jest-community/jest-extended/pull/1048",
+  "merged": false,
+  "date": "2026-12-22",
+  "language": "TypeScript"
+ },
+ {
+  "repo": "jest-community/jest-extended",
+  "stars": 2000,
+  "number": 1049,
+  "title": "fix: match members regardless of the order of loose expected items",
+  "url": "https://github.com/jest-community/jest-extended/pull/1049",
+  "merged": false,
+  "date": "2026-12-22",
+  "language": "TypeScript"
+ },
+ {
+  "repo": "jimp-dev/jimp",
+  "stars": 15000,
+  "number": 1603,
+  "title": "fix(tiff): decode the alpha of grayscale TIFFs",
+  "url": "https://github.com/jimp-dev/jimp/pull/1603",
+  "merged": false,
+  "date": "2026-12-22",
+  "language": "TypeScript"
+ },
+ {
+  "repo": "jj-vcs/jj",
+  "stars": 33000,
+  "number": 10991,
+  "title": "revset_graph: don't emit two missing edges to the same commit",
+  "url": "https://github.com/jj-vcs/jj/pull/10991",
+  "merged": false,
+  "date": "2026-12-21",
+  "language": "Rust"
+ },
+ {
+  "repo": "jj-vcs/jj",
+  "stars": 33000,
+  "number": 10992,
+  "title": "backend: keep canceled file terms in to_file_id_merge()",
+  "url": "https://github.com/jj-vcs/jj/pull/10992",
+  "merged": true,
+  "date": "2026-12-21",
+  "language": "Rust"
+ },
+ {
+  "repo": "jj-vcs/jj",
+  "stars": 33000,
+  "number": 10995,
+  "title": "dsl: check the nesting limit after alias expansion",
+  "url": "https://github.com/jj-vcs/jj/pull/10995",
+  "merged": false,
+  "date": "2026-12-21",
+  "language": "Rust"
+ },
+ {
+  "repo": "kobaltedev/kobalte",
+  "stars": 2000,
+  "number": 946,
+  "title": "fix(selection): escape item keys in data-key selectors (#480)",
+  "url": "https://github.com/kobaltedev/kobalte/pull/946",
+  "merged": true,
+  "date": "2026-12-22",
+  "language": "TypeScript"
+ },
+ {
+  "repo": "kobaltedev/kobalte",
+  "stars": 2000,
+  "number": 947,
+  "title": "fix(combobox): don't select all options on ctrl+a in the input (#499)",
+  "url": "https://github.com/kobaltedev/kobalte/pull/947",
+  "merged": true,
+  "date": "2026-12-22",
+  "language": "TypeScript"
+ },
+ {
+  "repo": "libarchive/libarchive",
+  "stars": 4000,
+  "number": 4030,
+  "title": "lha: skip a directory's declared body after reading its data",
+  "url": "https://github.com/libarchive/libarchive/pull/4030",
+  "merged": false,
+  "date": "2026-12-22",
+  "language": "C / C++"
+ },
+ {
+  "repo": "libsndfile/libsndfile",
+  "stars": 2000,
+  "number": 1267,
+  "title": "sndfile: Only guess SD2 from an SD2 resource fork",
+  "url": "https://github.com/libsndfile/libsndfile/pull/1267",
+  "merged": false,
+  "date": "2026-12-16",
+  "language": "C / C++"
+ },
+ {
+  "repo": "libssh2/libssh2",
+  "stars": 2000,
+  "number": 2787,
+  "title": "agent: keep flags and counter of security key signatures",
+  "url": "https://github.com/libssh2/libssh2/pull/2787",
+  "merged": false,
+  "date": "2026-12-21",
+  "language": "C / C++"
+ },
+ {
+  "repo": "llvm/llvm-project",
+  "stars": 42000,
+  "number": 255057,
+  "title": "[ConstantFolding] Honor input denormal mode in libm folds",
+  "url": "https://github.com/llvm/llvm-project/pull/255057",
+  "merged": false,
+  "date": "2026-12-21",
+  "language": "C / C++"
+ },
+ {
+  "repo": "llvm/llvm-project",
+  "stars": 42000,
+  "number": 255068,
+  "title": "[Reassociate] Fix crash when factoring out a negated NaN constant",
+  "url": "https://github.com/llvm/llvm-project/pull/255068",
+  "merged": false,
+  "date": "2026-12-21",
+  "language": "C / C++"
+ },
+ {
+  "repo": "Mbed-TLS/mbedtls",
+  "stars": 7000,
+  "number": 11141,
+  "title": "x509: don't count a self-issued intermediate against its issuer's pathLenConstraint",
+  "url": "https://github.com/Mbed-TLS/mbedtls/pull/11141",
+  "merged": false,
+  "date": "2026-12-16",
+  "language": "C / C++"
+ },
+ {
+  "repo": "messageformat/messageformat",
+  "stars": 2000,
+  "number": 488,
+  "title": "fix(icu-messageformat-1): keep the time zone in long and full time styles",
+  "url": "https://github.com/messageformat/messageformat/pull/488",
+  "merged": false,
+  "date": "2026-12-22",
+  "language": "TypeScript"
+ },
+ {
+  "repo": "messageformat/messageformat",
+  "stars": 2000,
+  "number": 489,
+  "title": "fix(icu-messageformat-1): convert percent skeletons to a valid unit",
+  "url": "https://github.com/messageformat/messageformat/pull/489",
+  "merged": false,
+  "date": "2026-12-22",
+  "language": "TypeScript"
+ },
+ {
+  "repo": "meta/lexical",
+  "stars": 24000,
+  "number": 10170,
+  "title": "[lexical] Bug Fix: Export highlight, subscript and superscript combined with code or highlight",
+  "url": "https://github.com/meta/lexical/pull/10170",
+  "merged": false,
+  "date": "2026-12-22",
+  "language": "TypeScript"
+ },
+ {
+  "repo": "microsoft/vscode-languageserver-node",
+  "stars": 2000,
+  "number": 1988,
+  "title": "Ignore cell data changes for cells not in the notebook",
+  "url": "https://github.com/microsoft/vscode-languageserver-node/pull/1988",
+  "merged": false,
+  "date": "2026-12-22",
+  "language": "TypeScript"
+ },
+ {
+  "repo": "mpv-player/mpv",
+  "stars": 39000,
+  "number": 19000,
+  "title": "demux: don't refresh seek when the demuxer is still at the start",
+  "url": "https://github.com/mpv-player/mpv/pull/19000",
+  "merged": false,
+  "date": "2026-12-16",
+  "language": "C / C++"
+ },
+ {
+  "repo": "nghttp2/nghttp2",
+  "stars": 5000,
+  "number": 3042,
+  "title": "Reset reserved push stream if its response cannot be sent",
+  "url": "https://github.com/nghttp2/nghttp2/pull/3042",
+  "merged": false,
+  "date": "2026-12-16",
+  "language": "C / C++"
+ },
+ {
+  "repo": "ninja-build/ninja",
+  "stars": 13000,
+  "number": 2918,
+  "title": "Treat only -1 from Stat() as an error in MakeDirs()",
+  "url": "https://github.com/ninja-build/ninja/pull/2918",
+  "merged": false,
+  "date": "2026-12-16",
+  "language": "C / C++"
+ },
+ {
+  "repo": "openssl/openssl",
+  "stars": 32000,
+  "number": 34508,
+  "title": "Recompute unused bits when clearing a bit past the end of a BIT STRING",
+  "url": "https://github.com/openssl/openssl/pull/34508",
+  "merged": false,
+  "date": "2026-12-16",
+  "language": "C / C++"
+ },
+ {
+  "repo": "OSGeo/PROJ",
+  "stars": 2000,
+  "number": 4994,
+  "title": "gridshift: invalidate cached cell when reading it fails",
+  "url": "https://github.com/OSGeo/PROJ/pull/4994",
+  "merged": false,
+  "date": "2026-12-16",
+  "language": "C / C++"
+ },
+ {
+  "repo": "OSGeo/PROJ",
+  "stars": 2000,
+  "number": 4995,
+  "title": "geogoffset: accept any horizontal unit when only dh is set",
+  "url": "https://github.com/OSGeo/PROJ/pull/4995",
+  "merged": false,
+  "date": "2026-12-16",
+  "language": "C / C++"
+ },
+ {
+  "repo": "ostreedev/ostree",
+  "stars": 2000,
+  "number": 3728,
+  "title": "rofiles-fuse: Accept -o direct_io with FUSE 3",
+  "url": "https://github.com/ostreedev/ostree/pull/3728",
+  "merged": false,
+  "date": "2026-12-22",
+  "language": "C / C++"
+ },
+ {
+  "repo": "pandas-dev/pandas",
+  "stars": 51000,
+  "number": 73098,
+  "title": "BUG: propagate NA in comparisons between null[pyarrow] arrays",
+  "url": "https://github.com/pandas-dev/pandas/pull/73098",
+  "merged": false,
+  "date": "2026-12-16",
+  "language": "Python"
+ },
+ {
+  "repo": "pgsty/silo",
+  "stars": 5000,
+  "number": 370,
+  "title": "[S3] Honor destination conditions on CopyObject",
+  "url": "https://github.com/pgsty/silo/pull/370",
+  "merged": true,
+  "date": "2026-12-12",
+  "language": "Go"
+ },
+ {
+  "repo": "php/php-src",
+  "stars": 42000,
+  "number": 26311,
+  "title": "Fix GH-26253: pcntl_interrupt_function() ignores pcntl_async_signals(false)",
+  "url": "https://github.com/php/php-src/pull/26311",
+  "merged": false,
+  "date": "2026-12-16",
+  "language": "C / C++"
+ },
+ {
+  "repo": "php/php-src",
+  "stars": 42000,
+  "number": 26312,
+  "title": "Fix GH-26255: stream_select() continues after TypeError for invalid stream",
+  "url": "https://github.com/php/php-src/pull/26312",
+  "merged": false,
+  "date": "2026-12-16",
+  "language": "C / C++"
+ },
+ {
+  "repo": "php/php-src",
+  "stars": 42000,
+  "number": 26313,
+  "title": "Fix GH-25710: Internal backed enum of a dl()-loaded extension with opcache",
+  "url": "https://github.com/php/php-src/pull/26313",
+  "merged": false,
+  "date": "2026-12-16",
+  "language": "C / C++"
+ },
+ {
+  "repo": "php/php-src",
+  "stars": 42000,
+  "number": 26314,
+  "title": "Fix GH-26254: finally block skipped when a VM interrupt throws on entry",
+  "url": "https://github.com/php/php-src/pull/26314",
+  "merged": false,
+  "date": "2026-12-16",
+  "language": "C / C++"
+ },
+ {
+  "repo": "pocoproject/poco",
+  "stars": 10000,
+  "number": 5926,
+  "title": "fix(Net): check the address length in operator >> (BinaryReader&, IPAddress&) #5910",
+  "url": "https://github.com/pocoproject/poco/pull/5926",
+  "merged": true,
+  "date": "2026-12-21",
+  "language": "C / C++"
+ },
+ {
+  "repo": "pocoproject/poco",
+  "stars": 10000,
+  "number": 5937,
+  "title": "fix(Prometheus): export each metric name once in Registry::exportTo #5642",
+  "url": "https://github.com/pocoproject/poco/pull/5937",
+  "merged": false,
+  "date": "2026-12-21",
+  "language": "C / C++"
+ },
+ {
+  "repo": "prettier/prettier",
+  "stars": 53000,
+  "number": 20791,
+  "title": "Fix extra blank line after nested ternaries in JSX attributes with `experimentalTernaries`",
+  "url": "https://github.com/prettier/prettier/pull/20791",
+  "merged": false,
+  "date": "2026-12-16",
+  "language": "TypeScript"
+ },
+ {
+  "repo": "qdrant/qdrant",
+  "stars": 36000,
+  "number": 11881,
+  "title": "Validate wal_retain_closed >= 1 in REST collection config",
+  "url": "https://github.com/qdrant/qdrant/pull/11881",
+  "merged": false,
+  "date": "2026-12-02",
+  "language": "Rust"
+ },
+ {
+  "repo": "redhat-et/ripwire",
+  "stars": 3000,
+  "number": 1087,
+  "title": "chains: TypeScript and JavaScript class bases as @reference.base captures (#446, round 4)",
+  "url": "https://github.com/redhat-et/ripwire/pull/1087",
+  "merged": false,
+  "date": "2026-12-21",
+  "language": "C / C++"
+ },
+ {
+  "repo": "risingwavelabs/risingwave",
+  "stars": 9000,
+  "number": 28216,
+  "title": "test: add proptest round-trip tests for ScalarImpl and ScalarAdapter serde",
+  "url": "https://github.com/risingwavelabs/risingwave/pull/28216",
+  "merged": false,
+  "date": "2026-12-01",
+  "language": "Rust"
+ },
+ {
+  "repo": "rollup/plugins",
+  "stars": 4000,
+  "number": 2090,
+  "title": "fix(babel): watch the Babel config files of each module",
+  "url": "https://github.com/rollup/plugins/pull/2090",
+  "merged": false,
+  "date": "2026-12-22",
+  "language": "TypeScript"
+ },
+ {
+  "repo": "rust-lang/rust",
+  "stars": 122000,
+  "number": 166887,
+  "title": "Add regression tests for #141380 and #108361",
+  "url": "https://github.com/rust-lang/rust/pull/166887",
+  "merged": false,
+  "date": "2026-12-01",
+  "language": "Rust"
+ },
+ {
+  "repo": "sinclairzx81/typebox",
+  "stars": 7000,
+  "number": 1758,
+  "title": "Extends: only compare numeric keys against a numeric Record",
+  "url": "https://github.com/sinclairzx81/typebox/pull/1758",
+  "merged": false,
+  "date": "2026-12-22",
+  "language": "TypeScript"
+ },
+ {
+  "repo": "sinclairzx81/typebox",
+  "stars": 7000,
+  "number": 1759,
+  "title": "Script: parse readonly on union and intersection members",
+  "url": "https://github.com/sinclairzx81/typebox/pull/1759",
+  "merged": false,
+  "date": "2026-12-22",
+  "language": "TypeScript"
+ },
+ {
+  "repo": "Starcounter-Jack/JSON-Patch",
+  "stars": 2000,
+  "number": 368,
+  "title": "fix: check `from` of a `move` or `copy` to the root path",
+  "url": "https://github.com/Starcounter-Jack/JSON-Patch/pull/368",
+  "merged": false,
+  "date": "2026-12-22",
+  "language": "TypeScript"
+ },
+ {
+  "repo": "staylor/react-helmet-async",
+  "stars": 2000,
+  "number": 295,
+  "title": "fix: encode attribute values in server-rendered html, body and title attributes",
+  "url": "https://github.com/staylor/react-helmet-async/pull/295",
+  "merged": false,
+  "date": "2026-12-22",
+  "language": "TypeScript"
+ },
+ {
+  "repo": "strukturag/libheif",
+  "stars": 2000,
+  "number": 1995,
+  "title": "Keep the memory counters of a MemoryHandle instead of looking them up by address",
+  "url": "https://github.com/strukturag/libheif/pull/1995",
+  "merged": false,
+  "date": "2026-12-16",
+  "language": "C / C++"
+ },
+ {
+  "repo": "stryker-mutator/stryker-js",
+  "stars": 4000,
+  "number": 6402,
+  "title": "fix(core): map test files reported in the resolved sandbox path back to the project",
+  "url": "https://github.com/stryker-mutator/stryker-js/pull/6402",
+  "merged": false,
+  "date": "2026-12-21",
+  "language": "TypeScript"
+ },
+ {
+  "repo": "tarantool/tarantool",
+  "stars": 4000,
+  "number": 14128,
+  "title": "yaml: respect encode_max_depth when encoding",
+  "url": "https://github.com/tarantool/tarantool/pull/14128",
+  "merged": false,
+  "date": "2026-12-22",
+  "language": "C / C++"
+ },
+ {
+  "repo": "tarantool/tarantool",
+  "stars": 4000,
+  "number": 14129,
+  "title": "box: reject incomparable key_def in compare_keys and merger",
+  "url": "https://github.com/tarantool/tarantool/pull/14129",
+  "merged": false,
+  "date": "2026-12-22",
+  "language": "C / C++"
+ },
+ {
+  "repo": "tarantool/tarantool",
+  "stars": 4000,
+  "number": 14130,
+  "title": "box: fix update of a map by an integer key",
+  "url": "https://github.com/tarantool/tarantool/pull/14130",
+  "merged": false,
+  "date": "2026-12-22",
+  "language": "C / C++"
+ },
+ {
+  "repo": "Tonejs/Tone.js",
+  "stars": 15000,
+  "number": 1573,
+  "title": "fix(Frequency): lower the frequency of dotted notes",
+  "url": "https://github.com/Tonejs/Tone.js/pull/1573",
+  "merged": false,
+  "date": "2026-12-22",
+  "language": "TypeScript"
+ },
+ {
+  "repo": "Tonejs/Tone.js",
+  "stars": 15000,
+  "number": 1574,
+  "title": "fix(TimeBase): convert \"samples\" values to the class's units",
+  "url": "https://github.com/Tonejs/Tone.js/pull/1574",
+  "merged": false,
+  "date": "2026-12-22",
+  "language": "TypeScript"
+ },
+ {
+  "repo": "transmission/transmission",
+  "stars": 16000,
+  "number": 9342,
+  "title": "fix: speeds grew without bound after the system clock moved back",
+  "url": "https://github.com/transmission/transmission/pull/9342",
+  "merged": false,
+  "date": "2026-12-16",
+  "language": "C / C++"
+ },
+ {
+  "repo": "uncrustify/uncrustify",
+  "stars": 3000,
+  "number": 4848,
+  "title": "Do not apply sp_assign next to a paren",
+  "url": "https://github.com/uncrustify/uncrustify/pull/4848",
+  "merged": true,
+  "date": "2026-12-17",
+  "language": "C / C++"
+ },
+ {
+  "repo": "uncrustify/uncrustify",
+  "stars": 3000,
+  "number": 4849,
+  "title": "Count nested namespace braces in the brace level",
+  "url": "https://github.com/uncrustify/uncrustify/pull/4849",
+  "merged": false,
+  "date": "2026-12-16",
+  "language": "C / C++"
+ },
+ {
+  "repo": "uncrustify/uncrustify",
+  "stars": 3000,
+  "number": 4850,
+  "title": "Stop marking the previous statement as FUNC_DEF",
+  "url": "https://github.com/uncrustify/uncrustify/pull/4850",
+  "merged": false,
+  "date": "2026-12-16",
+  "language": "C / C++"
+ },
+ {
+  "repo": "vim/vim",
+  "stars": 41000,
+  "number": 22273,
+  "title": "textprop: length of split property does not include line break",
+  "url": "https://github.com/vim/vim/pull/22273",
+  "merged": false,
+  "date": "2026-12-16",
+  "language": "C / C++"
+ },
+ {
+  "repo": "vim/vim",
+  "stars": 41000,
+  "number": 22274,
+  "title": "textprop: deleting last line of multi-line prop keeps wrong length",
+  "url": "https://github.com/vim/vim/pull/22274",
+  "merged": false,
+  "date": "2026-12-16",
+  "language": "C / C++"
+ },
+ {
+  "repo": "vim/vim",
+  "stars": 41000,
+  "number": 22275,
+  "title": "mksession: named acwrite buffer restored with :enew and :file",
+  "url": "https://github.com/vim/vim/pull/22275",
+  "merged": false,
+  "date": "2026-12-16",
+  "language": "C / C++"
+ },
+ {
+  "repo": "vim/vim",
+  "stars": 41000,
+  "number": 22276,
+  "title": "gj and gk stop on screen lines with only virtual text after the line",
+  "url": "https://github.com/vim/vim/pull/22276",
+  "merged": false,
+  "date": "2026-12-16",
+  "language": "C / C++"
+ },
+ {
+  "repo": "vim/vim",
+  "stars": 41000,
+  "number": 22277,
+  "title": "Vim may hang when recalling \":set key=\" from history",
+  "url": "https://github.com/vim/vim/pull/22277",
+  "merged": false,
+  "date": "2026-12-16",
+  "language": "C / C++"
+ },
+ {
+  "repo": "WayfireWM/wayfire",
+  "stars": 3000,
+  "number": 3258,
+  "title": "api: add a helper header for including config.h",
+  "url": "https://github.com/WayfireWM/wayfire/pull/3258",
+  "merged": true,
+  "date": "2026-12-13",
+  "language": "C / C++"
+ },
+ {
+  "repo": "wezterm/wezterm",
+  "stars": 30000,
+  "number": 8515,
+  "title": "term: start in ANSI mode, so DECRQM reports DECANM as set",
+  "url": "https://github.com/wezterm/wezterm/pull/8515",
+  "merged": false,
+  "date": "2026-12-22",
+  "language": "Rust"
+ },
+ {
+  "repo": "wezterm/wezterm",
+  "stars": 30000,
+  "number": 8516,
+  "title": "wezterm-cell: reject invalid enum bits when deserializing CellAttributes",
+  "url": "https://github.com/wezterm/wezterm/pull/8516",
+  "merged": false,
+  "date": "2026-12-22",
+  "language": "Rust"
+ },
+ {
+  "repo": "wpilibsuite/allwpilib",
+  "stars": 1000,
+  "number": 9783,
+  "title": "[examples] Fix C++ DifferentialDriveBot odometry init and max angular velocity",
+  "url": "https://github.com/wpilibsuite/allwpilib/pull/9783",
+  "merged": true,
+  "date": "2026-12-02",
+  "language": "C / C++"
+ },
+ {
+  "repo": "wxWidgets/wxWidgets",
+  "stars": 7000,
+  "number": 27541,
+  "title": "Fix use-after-free when wxWebRequest fails before becoming active",
+  "url": "https://github.com/wxWidgets/wxWidgets/pull/27541",
+  "merged": false,
+  "date": "2026-12-16",
+  "language": "C / C++"
+ },
+ {
+  "repo": "wxWidgets/wxWidgets",
+  "stars": 7000,
+  "number": 27610,
+  "title": "Ignore wxFileConfig entries with empty names instead of asserting",
+  "url": "https://github.com/wxWidgets/wxWidgets/pull/27610",
+  "merged": false,
+  "date": "2026-12-22",
+  "language": "C / C++"
+ },
+ {
+  "repo": "wxWidgets/wxWidgets",
+  "stars": 7000,
+  "number": 27611,
+  "title": "Preserve Unix file type of non-directory wxZipEntry",
+  "url": "https://github.com/wxWidgets/wxWidgets/pull/27611",
+  "merged": false,
+  "date": "2026-12-22",
+  "language": "C / C++"
+ }
+]

@@ -1,0 +1,32 @@
+name: Redraw profile
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  redraw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet fonttools==4.69.1
+      - run: python build/fetch.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - run: python build/draw.py
+      - name: Commit if anything changed
+        run: |
+          git add README.md art build/patches.json
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Redraw with today's patches"
+          git push
