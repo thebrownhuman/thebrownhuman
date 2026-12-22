@@ -1,0 +1,48 @@
+{
+  "_comment": "The words on my profile. Edit and push: GitHub redraws the page in about a minute.",
+  "lead": "I'm a software engineer at GE HealthCare in Bangalore. In open source I fix C and C++ more than anything else: compilers, crypto libraries, media tools, build systems. For myself I'm building a bank, in Java.",
+  "aside": "My name up there is a chart. Each layer is a language, as thick as its share of my patches to other people's projects.",
+  "log_note": "Counts pull requests to projects with 1,000+ stars, merged or still open. Redrawn every day.",
+  "headings": {
+    "log": "How far down it goes",
+    "merged": "Merged",
+    "projects": "Built from scratch",
+    "review": "In review"
+  },
+  "projects": [
+    {
+      "name": "Bank",
+      "language": "Java",
+      "made_with": "Java 21, Spring Boot",
+      "about": "A retail bank with a double-entry ledger, cards, lending and a payment gateway. The source is private; ask me about it."
+    },
+    {
+      "name": "emailServer",
+      "language": "Java",
+      "made_with": "Java 21, Spring Boot",
+      "url": "https://github.com/thebrownhuman/emailServer",
+      "about": "The shared mail service behind the bank, the shop and the login they use."
+    },
+    {
+      "name": "Codestead",
+      "language": "TypeScript",
+      "made_with": "TypeScript",
+      "url": "https://github.com/thebrownhuman/Codestead",
+      "about": "A self-hosted place to learn C, C++, Java and Python, running your code in isolation."
+    },
+    {
+      "name": "AstroEngine",
+      "language": "Python",
+      "made_with": "Python",
+      "url": "https://github.com/thebrownhuman/AstroEngine",
+      "about": "A Vedic astrology engine whose astronomy is checked against NASA JPL Horizons."
+    }
+  ],
+  "links": [
+    ["shivanshmishra.com", "https://shivanshmishra.com"],
+    ["LinkedIn", "https://www.linkedin.com/in/shivanshmishra-dev/"],
+    ["X", "https://x.com/thebrownhuman"],
+    ["Instagram", "https://instagram.com/thebrownhuman"],
+    ["Email", "mailto:thebrownhuman@gmail.com"]
+  ]
+}

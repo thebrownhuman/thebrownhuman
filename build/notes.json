@@ -2,7 +2,7 @@
   "pocoproject/poco#5926": "Fix a buffer overflow when reading an IP address from a binary stream",
   "uncrustify/uncrustify#4848": "Stop the assignment-spacing rule from firing next to a parenthesis",
   "WayfireWM/wayfire#3258": "One helper header for including config.h, replacing copies across the tree",
-  "wpilibsuite/allwpilib#9783": "Fix odometry start-up and top turning speed in the differential-drive robot example",
+  "wpilibsuite/allwpilib#9783": "Fix odometry start-up and top turning speed in a robot example",
   "jj-vcs/jj#10992": "Fix a panic when snapshotting an edited conflict",
   "bytecodealliance/rustix#1774": "Don't panic when querying a lock held by an open file description",
   "pgsty/silo#370": "Honour destination conditions on S3 CopyObject",

@@ -1,10 +1,15 @@
-"""Draw the profile art from build/patches.json and refresh the lists in README.md.
+"""Draw the whole profile from build/patches.json and build/content.json, then write README.md.
 
-name-*.svg   my name as a rock face: one stratum per language, thickness = share of patches
-log-*.svg    the drill log: every patch, filed by the part of the software stack it lands in
+name    my name as a rock face: one stratum per language, thickness = share of patches
+intro   the opening lines
+log     the drill log: every patch, filed by the part of the software stack it lands in
+pr-*    one clickable row per patch
+own-*   one clickable row per project of mine
+link-*  contact links
 
-Text is drawn as outlines because GitHub shows these files as images, where web
-fonts never load.
+Everything is drawn, words included, because GitHub sets README text in its own font at
+14px. Letters are outlines, since web fonts never load inside images. Every picture
+carries its words as alt text.
 """
 import json
 import math
@@ -20,17 +25,22 @@ from fontTools.ttLib import TTFont
 HERE = Path(__file__).parent
 ROOT = HERE.parent
 ART = ROOT / "art"
+REMOTE = "https://raw.githubusercontent.com/thebrownhuman/thebrownhuman/main/art"
+WIDE, MIDDLE, NARROW = 846, 600, 360
+SUFFIX = {WIDE: "", MIDDLE: "-middle", NARROW: "-narrow"}
+COLUMN = {WIDE: 226, MIDDLE: 204, NARROW: 0}  # where the second column starts, shared by the log and every row
+REVIEW_ROWS = 6
 
 # Bedrock first. Languages outside this list are folded into the topsoil.
 STRATA = ["C / C++", "TypeScript", "Rust", "Go", "Other"]
 THEMES = {
     "dark": {
         "ink": "#f0f3f6", "soft": "#9aa4af", "line": "#39424d", "cut": "#0d1117",
-        "C / C++": "#2196D6", "TypeScript": "#C4951A", "Rust": "#DB4F5E", "Go": "#1FA58C", "Other": "#7d8793",
+        "C / C++": "#2196D6", "TypeScript": "#C4951A", "Rust": "#DB4F5E", "Go": "#1FA58C", "Java": "#9B72E8", "Other": "#7d8793",
     },
     "light": {
         "ink": "#15191e", "soft": "#57606a", "line": "#c9d0d8", "cut": "#ffffff",
-        "C / C++": "#0A78BF", "TypeScript": "#B98500", "Rust": "#CC3F55", "Go": "#0F8F78", "Other": "#7a838d",
+        "C / C++": "#0A78BF", "TypeScript": "#B98500", "Rust": "#CC3F55", "Go": "#0F8F78", "Java": "#7A4FCB", "Other": "#7a838d",
     },
 }
 
@@ -108,6 +118,13 @@ class Sheet:
         )
         return width
 
+    def paragraph(self, x, y, text, size, leading, width, fill="ink", face=REGULAR):
+        """Set wrapped text and return the baseline after the last line."""
+        for row in wrap(text, size, width, face):
+            self.text(x, y, row, size, fill, face)
+            y += leading
+        return y
+
     def write(self, path, width, height):
         style = f"<style>{self.css}</style>" if self.css else ""
         path.write_text(
@@ -116,6 +133,21 @@ class Sheet:
             f'<defs>{"".join(self.defs)}</defs>{"".join(self.body)}</svg>\n',
             "utf-8", newline="\n",
         )
+
+
+def wrap(text, size, width, face=REGULAR):
+    rows = [""]
+    for word in text.split():
+        longer = f"{rows[-1]} {word}".strip()
+        if rows[-1] and face.width(longer, size) > width:
+            rows.append(word)
+        else:
+            rows[-1] = longer
+    # Don't strand a single word on the last line.
+    if len(rows) > 1 and " " not in rows[-1] and rows[-2].count(" ") > 2:
+        head, tail = rows[-2].rsplit(" ", 1)
+        rows[-2:] = [head, f"{tail} {rows[-1]}"]
+    return rows
 
 
 def escape(text):
@@ -138,6 +170,8 @@ def rock(sheet, language, scale=1.0):
         "Rust": ((11, 11), f'<g fill="{cut}"><circle cx="2.8" cy="2.8" r="1.25"/><circle cx="8.3" cy="8.3" r="1.25"/></g>'),
         # shale: broken laminae
         "Go": ((18, 8), f'<path {pen} d="M1 2h9M10 6h7"/>'),
+        # basalt: hexagonal columns
+        "Java": ((12, 20.8), f'<path {pen} d="M6 0V3.5L12 6.9V13.9L6 17.3V20.8M6 3.5L0 6.9V13.9L6 17.3"/>'),
         "Other": ((6, 6), f'<path {pen} d="M0 6L6 0"/>'),
     }[language]
     sheet.defs.append(
@@ -166,13 +200,13 @@ def shares(patches):
     return [(name, count[name]) for name in STRATA if count[name]]
 
 
-def draw_name(patches, theme, narrow):
+def draw_name(patches, theme, width):
     parts = shares(patches)
     total = sum(n for _, n in parts)
     spoken = ", ".join(f"{name} {n}" for name, n in parts)
     sheet = Sheet(theme, f"Shivansh Mishra. The letters are filled with one rock layer per language: {spoken} patches.")
-    width = 360 if narrow else 846
-    face_width = 360 if narrow else 664
+    narrow, stacked = width == NARROW, width < WIDE
+    face_width = width if stacked else 664
     gap = 9 if narrow else 13
 
     # Both words are set to the same width, so the shorter one stands taller.
@@ -227,7 +261,7 @@ def draw_name(patches, theme, narrow):
         )
     sheet.add("</g>")
 
-    if narrow:
+    if stacked:
         y = bottom + 30
         for i, (language, n, *_ ) in enumerate(levels):
             x = (i % 2) * 184
@@ -236,7 +270,7 @@ def draw_name(patches, theme, narrow):
             sheet.text(x + 24 + w + 7, y, str(n), 16, "soft")
             if i % 2 or i == len(levels) - 1:
                 y += 27
-        sheet.write(ART / f"name-{theme}-narrow.svg", width, y - 16)
+        sheet.write(ART / f"name-{theme}{SUFFIX[width]}.svg", width, y - 16)
         return
 
     # Survey labels: each one sits level with its layer, nudged apart where layers are thin.
@@ -290,7 +324,7 @@ def short(repo):
     return clash.get(repo, name.removesuffix("-project").removesuffix("-src"))
 
 
-def draw_log(patches, theme, narrow):
+def draw_log(patches, theme, width, note):
     spec = json.loads((HERE / "layers.json").read_text("utf-8"))
     home = {repo: layer["name"] for layer in spec["layers"] for repo in layer["repos"]}
     layers = defaultdict(lambda: defaultdict(list))
@@ -301,20 +335,19 @@ def draw_log(patches, theme, narrow):
     merged = sum(p["merged"] for p in patches)
     projects = len({p["repo"] for p in patches})
     sheet = Sheet(theme, f"Drill log of {len(patches)} patches to {projects} projects, {merged} merged, sorted by part of the software stack.")
-    width = 360 if narrow else 846
-    size, line, box = (15, 27, 12) if narrow else (15, 27, 12)
-    indent = 0 if narrow else 226
+    narrow, indent = width == NARROW, COLUMN[width]
+    size, line, box = 15, 27, 12
 
     # Key
     y = 16
     sample = [p for p in patches if p["language"] == STRATA[0]] or patches
     head = f"{len(patches)} patches, {projects} projects"
-    sheet.text(0, y, head, 17, face=BOLD)
+    head_width = sheet.text(0, y, head, 17, face=BOLD)
     if narrow:
         y += 27
         x = 0
     else:
-        x = indent
+        x = max(indent, head_width + 22)
     for state, words in ((True, f"{merged} merged"), (False, f"{len(patches) - merged} in review")):
         mark(sheet, x, y - 11.5, box, {**sample[0], "merged": state, "language": "Other"})
         x += box + 7
@@ -370,7 +403,12 @@ def draw_log(patches, theme, narrow):
             x += 4
             x += sheet.text(x, y, label, size) + 20
         y += 19
-    sheet.write(ART / f"log-{theme}{'-narrow' if narrow else ''}.svg", width, y)
+    sheet.add(
+        f'<path fill="none" stroke="{sheet.color["line"]}" stroke-width="1.5" '
+        f'd="M{"L".join(wave(0, width, y, 3.2, 90, 6))}"/>'
+    )
+    y = sheet.paragraph(indent, y + 26, note, 14, 20, width - indent, "soft")
+    sheet.write(ART / f"log-{theme}{SUFFIX[width]}.svg", width, y)
 
 
 def tidy(patch, notes):
@@ -380,46 +418,158 @@ def tidy(patch, notes):
         return notes[key]
     title = re.sub(r"^\s*(\[[^\]]+\]\s*|[\w./-]+(\([^)]*\))?!?:\s*|Fix GH-\d+:?\s*)+", "", patch["title"])
     title = re.sub(r"\s*\(?#\d+\)?\s*$", "", title).strip() or patch["title"]
-    if not re.match(r"\w*[_(]", title):  # leave function names as written
-        title = title[0].upper() + title[1:]
-    return escape(title).replace("|", "\\|")
+    title = title.replace("`", "")
+    return title if re.match(r"\w*[_(]", title) else title[0].upper() + title[1:]
 
 
-def refresh_readme(patches):
-    notes = json.loads((HERE / "notes.json").read_text("utf-8"))
+def draw_intro(content, theme, width):
+    sheet = Sheet(theme, content["lead"])
+    size, leading = {WIDE: (23, 34), MIDDLE: (21, 31), NARROW: (19, 28)}[width]
+    y = sheet.paragraph(0, size, content["lead"], size, leading, width)
+    y = sheet.paragraph(0, y + 6, content["aside"], 16, 24, width, "soft")
+    sheet.write(ART / f"intro-{theme}{SUFFIX[width]}.svg", width, y - 8)
+
+
+def draw_heading(name, words, theme):
+    sheet = Sheet(theme, words)
+    size = 27
+    # The display face is far taller than its point size, so measure it. Same letters for
+    # every heading, which keeps their baselines level.
+    _, low, _, high = (v * size / DISPLAY.upm for v in DISPLAY.ink("Hfglbit"))
+    baseline = math.ceil(high) + 1
+    width = sheet.text(0, baseline, words, size, face=DISPLAY)
+    sheet.write(ART / f"head-{name}-{theme}.svg", math.ceil(width) + 2, baseline + math.ceil(-low) + 1)
+
+
+def draw_patch(patch, words, name, theme, width):
+    sheet = Sheet(theme, words)
+    title, number = short(patch["repo"]), f'#{patch["number"]}'
+    mark(sheet, 0, 9, 14, patch)
+    sheet.text(23, 21.5, title, 17, face=BOLD)
+    w = REGULAR.width(number, 15)
+    sheet.text(width, 21.5, number, 15, "soft", anchor="end")
+    sheet.add(f'<path stroke="{sheet.color["line"]}" stroke-width="1.5" d="M{width - w:.1f} 26.5H{width}"/>')
+    if width == NARROW:
+        y = sheet.paragraph(23, 44, words, 16, 22, width - 23) - 4
+    else:
+        y = max(sheet.paragraph(COLUMN[width], 21.5, words, 16.5, 23, width - COLUMN[width] - 80) - 11, 34)
+    sheet.write(ART / f"{name}-{theme}{SUFFIX[width]}.svg", width, y)
+
+
+def draw_project(project, name, theme, width):
+    sheet = Sheet(theme, project["about"])
+    language = project["language"] if project["language"] in THEMES[theme] else "Other"
+    swatch(sheet, 0, 7, 40, language)
+    sheet.text(52, 24, project["name"], 20, face=BOLD)
+    sheet.text(52, 44, project["made_with"], 14.5, "soft")
+    if width == NARROW:
+        y = sheet.paragraph(0, 72, project["about"], 16, 22, width) + 4
+    else:
+        y = max(sheet.paragraph(COLUMN[width], 23, project["about"], 16.5, 23, width - COLUMN[width]) + 2, 64)
+    sheet.write(ART / f"{name}-{theme}{SUFFIX[width]}.svg", width, y)
+
+
+def draw_link(words, name, theme):
+    sheet = Sheet(theme, words)
+    width = sheet.text(0, 20, words, 17, face=BOLD)
+    line = "L".join(wave(0, width, 27, 1.6, 7, 3))
+    sheet.add(f'<path fill="none" stroke="{sheet.color[STRATA[0]]}" stroke-width="2" d="M{line}"/>')
+    sheet.write(ART / f"{name}-{theme}.svg", math.ceil(width) + 26, 34)
+
+
+def slug(text):
+    return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
+
+
+def picture(name, alt, link=None, responsive=True):
+    """One line of HTML that serves the right drawing for the reader's theme and screen."""
+    source = lambda media, file: f'<source media="{media}" srcset="{REMOTE}/{file}.svg">'
+    dark = "(prefers-color-scheme: dark)"
+    # From 768px GitHub puts the sidebar beside the README, so its column shrinks again.
+    narrow = ["(max-width: 600px)", "(min-width: 768px) and (max-width: 860px)"]
+    middle = ["(max-width: 1120px)"]
+    options = []
+    for media, width in ((narrow, NARROW), (middle, MIDDLE)) if responsive else ():
+        options.append(source(", ".join(f"{m} and {dark}" for m in media), f"{name}-dark{SUFFIX[width]}"))
+        options.append(source(", ".join(media), f"{name}-light{SUFFIX[width]}"))
+    options.append(source(dark, f"{name}-dark"))
+    size = ' width="100%"' if responsive else ""
+    html = f'<picture>{"".join(options)}<img align="top" alt="{escape(alt)}" src="{REMOTE}/{name}-light.svg"{size}></picture>'
+    return f'<a href="{escape(link)}">{html}</a>' if link else html
+
+
+def build_page(patches, content, notes):
+    """Draw everything and return the README that shows it."""
     order = {name: i for i, name in enumerate(STRATA)}
     rank = lambda p: (order.get(p["language"], 9), -p["stars"], p["repo"], p["number"])
-    row = lambda p: f'- [{p["repo"]}#{p["number"]}]({p["url"]}): {tidy(p, notes)}'
-
-    done = sorted((p for p in patches if p["merged"]), key=rank)
-    waiting, seen = [], set()
+    merged = sorted((p for p in patches if p["merged"]), key=rank)
+    review, seen = [], set()
     for patch in sorted((p for p in patches if not p["merged"] and p["language"] == STRATA[0]), key=rank):
-        noted = f'{patch["repo"]}#{patch["number"]}' in notes
-        if patch["repo"] not in seen and noted:
+        if patch["repo"] not in seen and f'{patch["repo"]}#{patch["number"]}' in notes:
             seen.add(patch["repo"])
-            waiting.append(patch)
-    fill = {"merged": "\n".join(map(row, done)), "review": "\n".join(map(row, waiting[:6]))}
+            review.append(patch)
 
-    readme = ROOT / "README.md"
-    text = readme.read_text("utf-8")
-    for name, lines in fill.items():
-        text, hits = re.subn(
-            rf"(<!-- {name} -->\n).*?(\n<!-- /{name} -->)", lambda m: m[1] + lines + m[2], text, flags=re.S
-        )
-        assert hits == 1, f"README.md is missing its {name} markers"
-    readme.write_text(text, "utf-8", newline="\n")
+    for theme in THEMES:
+        for name, words in content["headings"].items():
+            draw_heading(name, words, theme)
+        for words, _ in content["links"]:
+            draw_link(words, f"link-{slug(words)}", theme)
+        for width in SUFFIX:
+            draw_name(patches, theme, width)
+            draw_intro(content, theme, width)
+            draw_log(patches, theme, width, content["log_note"])
+            for project in content["projects"]:
+                draw_project(project, f'own-{slug(project["name"])}', theme, width)
+            for patch in merged + review[:REVIEW_ROWS]:
+                draw_patch(patch, tidy(patch, notes), f'pr-{slug(patch["repo"])}-{patch["number"]}', theme, width)
+
+    def heading(name):
+        return f'<h3>{picture(f"head-{name}", content["headings"][name], responsive=False)}</h3>'
+
+    def rows(chosen):
+        return [
+            picture(
+                f'pr-{slug(p["repo"])}-{p["number"]}',
+                f'{p["repo"]} #{p["number"]}, {"merged" if p["merged"] else "in review"}: {tidy(p, notes)}',
+                p["url"],
+            )
+            for p in chosen
+        ]
+
+    count = Counter(p["language"] if p["language"] in STRATA else "Other" for p in patches)
+    chart = ", ".join(f"{name} {count[name]}" for name in STRATA if count[name])
+    everything = "https://github.com/search?q=author%3Athebrownhuman+is%3Apr+-user%3Athebrownhuman&type=pullrequests"
+    blocks = [
+        [picture("name", f"Shivansh Mishra. The letters are layers of rock, one per language I patch: {chart}.")],
+        [picture("intro", f'{content["lead"]} {content["aside"]}')],
+        [heading("log")],
+        [picture("log", f"{len(patches)} patches to {len({p['repo'] for p in patches})} projects, {len(merged)} merged, "
+                        f"sorted from web libraries at the surface down to compilers. {content['log_note']}", everything)],
+        [heading("merged")],
+        rows(merged),
+        [heading("projects")],
+        [
+            picture(f'own-{slug(p["name"])}', f'{p["name"]} ({p["made_with"]}): {p["about"]}', p.get("url"))
+            for p in content["projects"]
+        ],
+        [heading("review")],
+        rows(review[:REVIEW_ROWS]),
+        [picture(f"link-{slug(words)}", words, url, responsive=False) for words, url in content["links"]],
+    ]
+    note = "<!-- Drawn by build/draw.py. Edit build/content.json instead of this file. -->"
+    body = [b[0] if b[0].startswith("<h3>") else "<p>\n" + "\n".join(b) + "\n</p>" for b in blocks if b]
+    return note + "\n\n" + "\n\n".join(body) + "\n"
 
 
 def main():
-    patches = json.loads((HERE / "patches.json").read_text("utf-8"))
+    load = lambda name: json.loads((HERE / name).read_text("utf-8"))
     ART.mkdir(exist_ok=True)
-    for theme in THEMES:
-        for narrow in (False, True):
-            draw_name(patches, theme, narrow)
-            draw_log(patches, theme, narrow)
-    refresh_readme(patches)
-    for file in sorted(ART.glob("*.svg")):
-        print(f"{file.name:26} {file.stat().st_size / 1024:6.1f} KB")
+    for old in ART.glob("*.svg"):
+        old.unlink()
+    readme = build_page(load("patches.json"), load("content.json"), load("notes.json"))
+    (ROOT / "README.md").write_text(readme, "utf-8", newline="\n")
+    files = list(ART.glob("*.svg"))
+    print(f"{len(files)} drawings, {sum(f.stat().st_size for f in files) / 1024:.0f} KB, README {len(readme) / 1024:.0f} KB")
 
 
 if __name__ == "__main__":
