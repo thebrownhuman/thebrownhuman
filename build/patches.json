@@ -320,6 +320,16 @@
   "language": "Go"
  },
  {
+  "repo": "golang/go",
+  "stars": 138000,
+  "number": 84297,
+  "title": "cmd/compile: fix the rotate of a merged RLDICL and SRDconst [0] on ppc64x",
+  "url": "https://github.com/golang/go/pull/84297",
+  "merged": false,
+  "date": "2026-12-22",
+  "language": "Go"
+ },
+ {
   "repo": "golang/net",
   "stars": 3000,
   "number": 295,
