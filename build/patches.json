@@ -140,16 +140,6 @@
   "language": "Rust"
  },
  {
-  "repo": "coder/coder",
-  "stars": 18000,
-  "number": 33596,
-  "title": "fix(site/src/modules/resources): show an empty state for agents with no logs",
-  "url": "https://github.com/coder/coder/pull/33596",
-  "merged": false,
-  "date": "2026-12-16",
-  "language": "TypeScript"
- },
- {
   "repo": "denoland/deno",
   "stars": 109000,
   "number": 37266,
@@ -355,7 +345,7 @@
   "number": 1048,
   "title": "fix: recognise Dates from another realm in date matchers",
   "url": "https://github.com/jest-community/jest-extended/pull/1048",
-  "merged": false,
+  "merged": true,
   "date": "2026-12-22",
   "language": "TypeScript"
  },
@@ -365,7 +355,7 @@
   "number": 1049,
   "title": "fix: match members regardless of the order of loose expected items",
   "url": "https://github.com/jest-community/jest-extended/pull/1049",
-  "merged": false,
+  "merged": true,
   "date": "2026-12-22",
   "language": "TypeScript"
  },
@@ -540,6 +530,16 @@
   "language": "C / C++"
  },
  {
+  "repo": "netdata/netdata",
+  "stars": 82000,
+  "number": 25710,
+  "title": "fix(exporting): keep Prometheus remote write formatter state per instance",
+  "url": "https://github.com/netdata/netdata/pull/25710",
+  "merged": true,
+  "date": "2026-12-23",
+  "language": "C / C++"
+ },
+ {
   "repo": "nghttp2/nghttp2",
   "stars": 5000,
   "number": 3042,
@@ -707,6 +707,36 @@
   "url": "https://github.com/redhat-et/ripwire/pull/1087",
   "merged": false,
   "date": "2026-12-21",
+  "language": "C / C++"
+ },
+ {
+  "repo": "redhat-et/ripwire",
+  "stars": 3000,
+  "number": 1094,
+  "title": "resolve: a uv workspace's member packages are Python import roots (#998)",
+  "url": "https://github.com/redhat-et/ripwire/pull/1094",
+  "merged": false,
+  "date": "2026-12-22",
+  "language": "C / C++"
+ },
+ {
+  "repo": "redhat-et/ripwire",
+  "stars": 3000,
+  "number": 1095,
+  "title": "deps: Dart import and export URIs are file edges (#551)",
+  "url": "https://github.com/redhat-et/ripwire/pull/1095",
+  "merged": false,
+  "date": "2026-12-22",
+  "language": "C / C++"
+ },
+ {
+  "repo": "redhat-et/ripwire",
+  "stars": 3000,
+  "number": 1096,
+  "title": "tangle: the steering-locals walk reads Dart (#873)",
+  "url": "https://github.com/redhat-et/ripwire/pull/1096",
+  "merged": false,
+  "date": "2026-12-22",
   "language": "C / C++"
  },
  {
