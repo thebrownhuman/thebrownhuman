@@ -82,16 +82,6 @@
  {
   "repo": "bootc-dev/bootc",
   "stars": 2000,
-  "number": 2782,
-  "title": "blockdev: Probe with blkid whenever lsblk leaves partition types unset",
-  "url": "https://github.com/bootc-dev/bootc/pull/2782",
-  "merged": false,
-  "date": "2026-12-21",
-  "language": "Rust"
- },
- {
-  "repo": "bootc-dev/bootc",
-  "stars": 2000,
   "number": 2783,
   "title": "composefs: Keep the digest out of Type 1 entry file names",
   "url": "https://github.com/bootc-dev/bootc/pull/2783",
@@ -260,6 +250,16 @@
   "language": "Go"
  },
  {
+  "repo": "gfx-rs/wgpu",
+  "stars": 19000,
+  "number": 11554,
+  "title": "[naga hlsl-out] Write `break` after a switch case that ends with `discard`",
+  "url": "https://github.com/gfx-rs/wgpu/pull/11554",
+  "merged": false,
+  "date": "2026-12-24",
+  "language": "Rust"
+ },
+ {
   "repo": "ggml-org/llama.cpp",
   "stars": 140000,
   "number": 33475,
@@ -395,8 +395,8 @@
   "number": 10995,
   "title": "dsl: check the nesting limit after alias expansion",
   "url": "https://github.com/jj-vcs/jj/pull/10995",
-  "merged": false,
-  "date": "2026-12-21",
+  "merged": true,
+  "date": "2026-12-23",
   "language": "Rust"
  },
  {
@@ -595,8 +595,8 @@
   "number": 3728,
   "title": "rofiles-fuse: Accept -o direct_io with FUSE 3",
   "url": "https://github.com/ostreedev/ostree/pull/3728",
-  "merged": false,
-  "date": "2026-12-22",
+  "merged": true,
+  "date": "2026-12-23",
   "language": "C / C++"
  },
  {
@@ -921,7 +921,7 @@
  },
  {
   "repo": "vim/vim",
-  "stars": 41000,
+  "stars": 42000,
   "number": 22273,
   "title": "textprop: length of split property does not include line break",
   "url": "https://github.com/vim/vim/pull/22273",
@@ -931,7 +931,7 @@
  },
  {
   "repo": "vim/vim",
-  "stars": 41000,
+  "stars": 42000,
   "number": 22274,
   "title": "textprop: deleting last line of multi-line prop keeps wrong length",
   "url": "https://github.com/vim/vim/pull/22274",
@@ -941,7 +941,7 @@
  },
  {
   "repo": "vim/vim",
-  "stars": 41000,
+  "stars": 42000,
   "number": 22275,
   "title": "mksession: named acwrite buffer restored with :enew and :file",
   "url": "https://github.com/vim/vim/pull/22275",
@@ -951,7 +951,7 @@
  },
  {
   "repo": "vim/vim",
-  "stars": 41000,
+  "stars": 42000,
   "number": 22276,
   "title": "gj and gk stop on screen lines with only virtual text after the line",
   "url": "https://github.com/vim/vim/pull/22276",
@@ -961,7 +961,7 @@
  },
  {
   "repo": "vim/vim",
-  "stars": 41000,
+  "stars": 42000,
   "number": 22277,
   "title": "Vim may hang when recalling \":set key=\" from history",
   "url": "https://github.com/vim/vim/pull/22277",
@@ -997,6 +997,16 @@
   "url": "https://github.com/wezterm/wezterm/pull/8516",
   "merged": false,
   "date": "2026-12-22",
+  "language": "Rust"
+ },
+ {
+  "repo": "wezterm/wezterm",
+  "stars": 30000,
+  "number": 8529,
+  "title": "term: answer DECRQM for reverse video and the alternate screen modes",
+  "url": "https://github.com/wezterm/wezterm/pull/8529",
+  "merged": false,
+  "date": "2026-12-24",
   "language": "Rust"
  },
  {
