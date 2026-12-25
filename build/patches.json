@@ -1,5 +1,15 @@
 [
  {
+  "repo": "adobe/react-spectrum",
+  "stars": 16000,
+  "number": 11202,
+  "title": "fix(date): handle the last year of the Umm al-Qura calendar",
+  "url": "https://github.com/adobe/react-spectrum/pull/11202",
+  "merged": false,
+  "date": "2026-12-25",
+  "language": "TypeScript"
+ },
+ {
   "repo": "apache/datafusion-ballista",
   "stars": 2000,
   "number": 2995,
@@ -121,7 +131,7 @@
  },
  {
   "repo": "cloudflare/pingora",
-  "stars": 28000,
+  "stars": 29000,
   "number": 1214,
   "title": "Document that custom_l4 is not part of the reuse key",
   "url": "https://github.com/cloudflare/pingora/pull/1214",
@@ -250,6 +260,36 @@
   "language": "Go"
  },
  {
+  "repo": "fsouza/fake-gcs-server",
+  "stars": 2000,
+  "number": 2480,
+  "title": "Keep unset fields on bucket PATCH and store bucket labels",
+  "url": "https://github.com/fsouza/fake-gcs-server/pull/2480",
+  "merged": false,
+  "date": "2026-12-24",
+  "language": "Go"
+ },
+ {
+  "repo": "fsouza/fake-gcs-server",
+  "stars": 2000,
+  "number": 2481,
+  "title": "Check compose source generation and ifGenerationMatch",
+  "url": "https://github.com/fsouza/fake-gcs-server/pull/2481",
+  "merged": false,
+  "date": "2026-12-24",
+  "language": "Go"
+ },
+ {
+  "repo": "fsouza/fake-gcs-server",
+  "stars": 2000,
+  "number": 2482,
+  "title": "Page through versioned object listings by name and generation",
+  "url": "https://github.com/fsouza/fake-gcs-server/pull/2482",
+  "merged": false,
+  "date": "2026-12-24",
+  "language": "Go"
+ },
+ {
   "repo": "gfx-rs/wgpu",
   "stars": 19000,
   "number": 11554,
@@ -261,7 +301,7 @@
  },
  {
   "repo": "ggml-org/llama.cpp",
-  "stars": 140000,
+  "stars": 141000,
   "number": 33475,
   "title": "CUDA: add SIGMOID_BACK",
   "url": "https://github.com/ggml-org/llama.cpp/pull/33475",
@@ -291,7 +331,7 @@
  },
  {
   "repo": "golang/go",
-  "stars": 138000,
+  "stars": 139000,
   "number": 84120,
   "title": "net/http: don't fail a request whose body is closed after ContentLength bytes",
   "url": "https://github.com/golang/go/pull/84120",
@@ -301,7 +341,7 @@
  },
  {
   "repo": "golang/go",
-  "stars": 138000,
+  "stars": 139000,
   "number": 84121,
   "title": "math/big: don't report an underflow to zero as exact in Rat.Float32/64",
   "url": "https://github.com/golang/go/pull/84121",
@@ -311,7 +351,7 @@
  },
  {
   "repo": "golang/go",
-  "stars": 138000,
+  "stars": 139000,
   "number": 84297,
   "title": "cmd/compile: fix the rotate of a merged RLDICL and SRDconst [0] on ppc64x",
   "url": "https://github.com/golang/go/pull/84297",
@@ -680,6 +720,26 @@
   "language": "C / C++"
  },
  {
+  "repo": "podman-desktop/podman-desktop",
+  "stars": 8000,
+  "number": 20700,
+  "title": "fix(podman): show the not mounted message when registries.conf.d is missing",
+  "url": "https://github.com/podman-desktop/podman-desktop/pull/20700",
+  "merged": false,
+  "date": "2026-12-25",
+  "language": "TypeScript"
+ },
+ {
+  "repo": "podman-desktop/podman-desktop",
+  "stars": 8000,
+  "number": 20701,
+  "title": "fix(main): start the first connection that can be started",
+  "url": "https://github.com/podman-desktop/podman-desktop/pull/20701",
+  "merged": false,
+  "date": "2026-12-25",
+  "language": "TypeScript"
+ },
+ {
   "repo": "prettier/prettier",
   "stars": 53000,
   "number": 20791,
@@ -688,6 +748,26 @@
   "merged": false,
   "date": "2026-12-16",
   "language": "TypeScript"
+ },
+ {
+  "repo": "prettier/prettier",
+  "stars": 53000,
+  "number": 20891,
+  "title": "Keep escaped whitespace before a line break in YAML double quoted strings",
+  "url": "https://github.com/prettier/prettier/pull/20891",
+  "merged": false,
+  "date": "2026-12-25",
+  "language": "TypeScript"
+ },
+ {
+  "repo": "python/cpython",
+  "stars": 77000,
+  "number": 164487,
+  "title": "gh-164105: Keep evaluated templates intact in FORWARDREF annotations",
+  "url": "https://github.com/python/cpython/pull/164487",
+  "merged": false,
+  "date": "2026-12-24",
+  "language": "Python"
  },
  {
   "repo": "qdrant/qdrant",
@@ -735,8 +815,8 @@
   "number": 1096,
   "title": "tangle: the steering-locals walk reads Dart (#873)",
   "url": "https://github.com/redhat-et/ripwire/pull/1096",
-  "merged": false,
-  "date": "2026-12-22",
+  "merged": true,
+  "date": "2026-12-24",
   "language": "C / C++"
  },
  {
@@ -810,6 +890,26 @@
   "language": "TypeScript"
  },
  {
+  "repo": "strongswan/strongswan",
+  "stars": 3000,
+  "number": 3250,
+  "title": "ike-mid-sync: Determine P2 before updating the responder message ID",
+  "url": "https://github.com/strongswan/strongswan/pull/3250",
+  "merged": false,
+  "date": "2026-12-24",
+  "language": "C / C++"
+ },
+ {
+  "repo": "strongswan/strongswan",
+  "stars": 3000,
+  "number": 3251,
+  "title": "constraints: Handle self-issued certificates as in RFC 5280",
+  "url": "https://github.com/strongswan/strongswan/pull/3251",
+  "merged": false,
+  "date": "2026-12-24",
+  "language": "C / C++"
+ },
+ {
   "repo": "strukturag/libheif",
   "stars": 2000,
   "number": 1995,
@@ -857,6 +957,46 @@
   "url": "https://github.com/tarantool/tarantool/pull/14130",
   "merged": false,
   "date": "2026-12-22",
+  "language": "C / C++"
+ },
+ {
+  "repo": "tarantool/tarantool",
+  "stars": 4000,
+  "number": 14164,
+  "title": "lua: keep tuple formats in msgpack objects taken from an iterator",
+  "url": "https://github.com/tarantool/tarantool/pull/14164",
+  "merged": false,
+  "date": "2026-12-24",
+  "language": "C / C++"
+ },
+ {
+  "repo": "tarantool/tarantool",
+  "stars": 4000,
+  "number": 14165,
+  "title": "box: reject index types with an embedded NUL byte",
+  "url": "https://github.com/tarantool/tarantool/pull/14165",
+  "merged": false,
+  "date": "2026-12-24",
+  "language": "C / C++"
+ },
+ {
+  "repo": "tarantool/tarantool",
+  "stars": 4000,
+  "number": 14166,
+  "title": "box: drop stale index options from Lua objects",
+  "url": "https://github.com/tarantool/tarantool/pull/14166",
+  "merged": false,
+  "date": "2026-12-24",
+  "language": "C / C++"
+ },
+ {
+  "repo": "tarantool/tarantool",
+  "stars": 4000,
+  "number": 14167,
+  "title": "box: fix validation of MsgPack ext IDs above 31",
+  "url": "https://github.com/tarantool/tarantool/pull/14167",
+  "merged": false,
+  "date": "2026-12-24",
   "language": "C / C++"
  },
  {
@@ -918,6 +1058,16 @@
   "merged": false,
   "date": "2026-12-16",
   "language": "C / C++"
+ },
+ {
+  "repo": "uutils/coreutils",
+  "stars": 25000,
+  "number": 17839,
+  "title": "date: keep the case of time zone abbreviations in %Z",
+  "url": "https://github.com/uutils/coreutils/pull/17839",
+  "merged": false,
+  "date": "2026-12-25",
+  "language": "Rust"
  },
  {
   "repo": "vim/vim",
