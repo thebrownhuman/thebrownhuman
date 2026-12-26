@@ -195,8 +195,8 @@
   "number": 562,
   "title": "fix: read <expires> in the sitemap parser",
   "url": "https://github.com/ekalinin/sitemap.js/pull/562",
-  "merged": false,
-  "date": "2026-12-22",
+  "merged": true,
+  "date": "2026-12-26",
   "language": "TypeScript"
  },
  {
@@ -205,8 +205,8 @@
   "number": 563,
   "title": "fix: escape tabs and line breaks that XML readers would change",
   "url": "https://github.com/ekalinin/sitemap.js/pull/563",
-  "merged": false,
-  "date": "2026-12-22",
+  "merged": true,
+  "date": "2026-12-26",
   "language": "TypeScript"
  },
  {
@@ -795,18 +795,8 @@
   "number": 1094,
   "title": "resolve: a uv workspace's member packages are Python import roots (#998)",
   "url": "https://github.com/redhat-et/ripwire/pull/1094",
-  "merged": false,
-  "date": "2026-12-22",
-  "language": "C / C++"
- },
- {
-  "repo": "redhat-et/ripwire",
-  "stars": 3000,
-  "number": 1095,
-  "title": "deps: Dart import and export URIs are file edges (#551)",
-  "url": "https://github.com/redhat-et/ripwire/pull/1095",
-  "merged": false,
-  "date": "2026-12-22",
+  "merged": true,
+  "date": "2026-12-25",
   "language": "C / C++"
  },
  {
