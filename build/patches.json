@@ -190,6 +190,16 @@
   "language": "C / C++"
  },
  {
+  "repo": "eclipse-mosquitto/mosquitto",
+  "stars": 12000,
+  "number": 3908,
+  "title": "Fix bridge retained messages being denied with per_listener_settings",
+  "url": "https://github.com/eclipse-mosquitto/mosquitto/pull/3908",
+  "merged": false,
+  "date": "2026-12-26",
+  "language": "C / C++"
+ },
+ {
   "repo": "ekalinin/sitemap.js",
   "stars": 2000,
   "number": 562,
@@ -238,6 +248,16 @@
   "merged": false,
   "date": "2026-12-22",
   "language": "TypeScript"
+ },
+ {
+  "repo": "fluent/fluent-bit",
+  "stars": 8000,
+  "number": 13213,
+  "title": "input_log: charge outputs after writing conditional route metadata",
+  "url": "https://github.com/fluent/fluent-bit/pull/13213",
+  "merged": false,
+  "date": "2026-12-26",
+  "language": "C / C++"
  },
  {
   "repo": "fsouza/fake-gcs-server",
@@ -380,6 +400,16 @@
   "language": "TypeScript"
  },
  {
+  "repo": "grafana/k6",
+  "stars": 33000,
+  "number": 6822,
+  "title": "fix(http): honor the submit button's formaction in submitForm",
+  "url": "https://github.com/grafana/k6/pull/6822",
+  "merged": false,
+  "date": "2026-12-26",
+  "language": "Go"
+ },
+ {
   "repo": "jest-community/jest-extended",
   "stars": 2000,
   "number": 1048,
@@ -405,8 +435,8 @@
   "number": 1603,
   "title": "fix(tiff): decode the alpha of grayscale TIFFs",
   "url": "https://github.com/jimp-dev/jimp/pull/1603",
-  "merged": false,
-  "date": "2026-12-22",
+  "merged": true,
+  "date": "2026-12-26",
   "language": "TypeScript"
  },
  {
