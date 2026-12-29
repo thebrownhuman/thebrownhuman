@@ -480,6 +480,16 @@
   "language": "Rust"
  },
  {
+  "repo": "jsx-eslint/eslint-plugin-react",
+  "stars": 9000,
+  "number": 4116,
+  "title": "[Fix] `jsx-one-expression-per-line`: keep space after text in autofix",
+  "url": "https://github.com/jsx-eslint/eslint-plugin-react/pull/4116",
+  "merged": false,
+  "date": "2026-12-28",
+  "language": "TypeScript"
+ },
+ {
   "repo": "kobaltedev/kobalte",
   "stars": 2000,
   "number": 946,
@@ -668,6 +678,26 @@
   "merged": false,
   "date": "2026-12-16",
   "language": "C / C++"
+ },
+ {
+  "repo": "ossf/cve-bin-tool",
+  "stars": 2000,
+  "number": 6745,
+  "title": "refactor(cvedb): look up schema in latest_schema()",
+  "url": "https://github.com/ossf/cve-bin-tool/pull/6745",
+  "merged": false,
+  "date": "2026-12-28",
+  "language": "Python"
+ },
+ {
+  "repo": "ossf/cve-bin-tool",
+  "stars": 2000,
+  "number": 6746,
+  "title": "fix(cli): scan with all data sources disabled",
+  "url": "https://github.com/ossf/cve-bin-tool/pull/6746",
+  "merged": false,
+  "date": "2026-12-28",
+  "language": "Python"
  },
  {
   "repo": "ostreedev/ostree",
@@ -1045,8 +1075,8 @@
   "number": 1573,
   "title": "fix(Frequency): lower the frequency of dotted notes",
   "url": "https://github.com/Tonejs/Tone.js/pull/1573",
-  "merged": false,
-  "date": "2026-12-22",
+  "merged": true,
+  "date": "2026-12-29",
   "language": "TypeScript"
  },
  {
@@ -1055,8 +1085,8 @@
   "number": 1574,
   "title": "fix(TimeBase): convert \"samples\" values to the class's units",
   "url": "https://github.com/Tonejs/Tone.js/pull/1574",
-  "merged": false,
-  "date": "2026-12-22",
+  "merged": true,
+  "date": "2026-12-29",
   "language": "TypeScript"
  },
  {
