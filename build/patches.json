@@ -245,8 +245,8 @@
   "number": 3764,
   "title": "fix(adapter-commons): compare null and undefined as equal in the sorter",
   "url": "https://github.com/feathersjs/feathers/pull/3764",
-  "merged": false,
-  "date": "2026-12-22",
+  "merged": true,
+  "date": "2026-12-30",
   "language": "TypeScript"
  },
  {
@@ -901,7 +901,7 @@
  },
  {
   "repo": "rust-lang/rust",
-  "stars": 122000,
+  "stars": 123000,
   "number": 166887,
   "title": "Add regression tests for #141380 and #108361",
   "url": "https://github.com/rust-lang/rust/pull/166887",
