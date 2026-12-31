@@ -372,16 +372,6 @@
  {
   "repo": "golang/go",
   "stars": 139000,
-  "number": 84121,
-  "title": "math/big: don't report an underflow to zero as exact in Rat.Float32/64",
-  "url": "https://github.com/golang/go/pull/84121",
-  "merged": false,
-  "date": "2026-12-16",
-  "language": "Go"
- },
- {
-  "repo": "golang/go",
-  "stars": 139000,
   "number": 84297,
   "title": "cmd/compile: fix the rotate of a merged RLDICL and SRDconst [0] on ppc64x",
   "url": "https://github.com/golang/go/pull/84297",
@@ -685,8 +675,8 @@
   "number": 6745,
   "title": "refactor(cvedb): look up schema in latest_schema()",
   "url": "https://github.com/ossf/cve-bin-tool/pull/6745",
-  "merged": false,
-  "date": "2026-12-28",
+  "merged": true,
+  "date": "2026-12-30",
   "language": "Python"
  },
  {
@@ -695,8 +685,8 @@
   "number": 6746,
   "title": "fix(cli): scan with all data sources disabled",
   "url": "https://github.com/ossf/cve-bin-tool/pull/6746",
-  "merged": false,
-  "date": "2026-12-28",
+  "merged": true,
+  "date": "2026-12-30",
   "language": "Python"
  },
  {
@@ -805,8 +795,8 @@
   "number": 20701,
   "title": "fix(main): start the first connection that can be started",
   "url": "https://github.com/podman-desktop/podman-desktop/pull/20701",
-  "merged": false,
-  "date": "2026-12-25",
+  "merged": true,
+  "date": "2026-12-30",
   "language": "TypeScript"
  },
  {
@@ -877,6 +867,26 @@
   "url": "https://github.com/redhat-et/ripwire/pull/1096",
   "merged": true,
   "date": "2026-12-24",
+  "language": "C / C++"
+ },
+ {
+  "repo": "redhat-et/ripwire",
+  "stars": 3000,
+  "number": 1183,
+  "title": "for-route: a type and its method in two spans name one symbol (#933)",
+  "url": "https://github.com/redhat-et/ripwire/pull/1183",
+  "merged": false,
+  "date": "2026-12-30",
+  "language": "C / C++"
+ },
+ {
+  "repo": "redhat-et/ripwire",
+  "stars": 3000,
+  "number": 1184,
+  "title": "deps: a PHP static call through a `use ... as` alias reaches the class it names (#552)",
+  "url": "https://github.com/redhat-et/ripwire/pull/1184",
+  "merged": false,
+  "date": "2026-12-30",
   "language": "C / C++"
  },
  {
@@ -1138,56 +1148,6 @@
   "merged": false,
   "date": "2026-12-25",
   "language": "Rust"
- },
- {
-  "repo": "vim/vim",
-  "stars": 42000,
-  "number": 22273,
-  "title": "textprop: length of split property does not include line break",
-  "url": "https://github.com/vim/vim/pull/22273",
-  "merged": false,
-  "date": "2026-12-16",
-  "language": "C / C++"
- },
- {
-  "repo": "vim/vim",
-  "stars": 42000,
-  "number": 22274,
-  "title": "textprop: deleting last line of multi-line prop keeps wrong length",
-  "url": "https://github.com/vim/vim/pull/22274",
-  "merged": false,
-  "date": "2026-12-16",
-  "language": "C / C++"
- },
- {
-  "repo": "vim/vim",
-  "stars": 42000,
-  "number": 22275,
-  "title": "mksession: named acwrite buffer restored with :enew and :file",
-  "url": "https://github.com/vim/vim/pull/22275",
-  "merged": false,
-  "date": "2026-12-16",
-  "language": "C / C++"
- },
- {
-  "repo": "vim/vim",
-  "stars": 42000,
-  "number": 22276,
-  "title": "gj and gk stop on screen lines with only virtual text after the line",
-  "url": "https://github.com/vim/vim/pull/22276",
-  "merged": false,
-  "date": "2026-12-16",
-  "language": "C / C++"
- },
- {
-  "repo": "vim/vim",
-  "stars": 42000,
-  "number": 22277,
-  "title": "Vim may hang when recalling \":set key=\" from history",
-  "url": "https://github.com/vim/vim/pull/22277",
-  "merged": false,
-  "date": "2026-12-16",
-  "language": "C / C++"
  },
  {
   "repo": "WayfireWM/wayfire",
