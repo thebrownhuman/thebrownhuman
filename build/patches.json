@@ -500,6 +500,26 @@
   "language": "TypeScript"
  },
  {
+  "repo": "langchain4j/langchain4j",
+  "stars": 14000,
+  "number": 7959,
+  "title": "fix(splitters): cut the overlap with the configured sentence model",
+  "url": "https://github.com/langchain4j/langchain4j/pull/7959",
+  "merged": false,
+  "date": "2027-01-01",
+  "language": "Java"
+ },
+ {
+  "repo": "langchain4j/langchain4j",
+  "stars": 14000,
+  "number": 7961,
+  "title": "fix(qdrant): compare Float values in range filters the way they are stored",
+  "url": "https://github.com/langchain4j/langchain4j/pull/7961",
+  "merged": false,
+  "date": "2027-01-01",
+  "language": "Java"
+ },
+ {
   "repo": "libarchive/libarchive",
   "stars": 4000,
   "number": 4030,
@@ -842,16 +862,6 @@
  {
   "repo": "redhat-et/ripwire",
   "stars": 3000,
-  "number": 1087,
-  "title": "chains: TypeScript and JavaScript class bases as @reference.base captures (#446, round 4)",
-  "url": "https://github.com/redhat-et/ripwire/pull/1087",
-  "merged": false,
-  "date": "2026-12-21",
-  "language": "C / C++"
- },
- {
-  "repo": "redhat-et/ripwire",
-  "stars": 3000,
   "number": 1094,
   "title": "resolve: a uv workspace's member packages are Python import roots (#998)",
   "url": "https://github.com/redhat-et/ripwire/pull/1094",
@@ -887,6 +897,86 @@
   "url": "https://github.com/redhat-et/ripwire/pull/1184",
   "merged": false,
   "date": "2026-12-30",
+  "language": "C / C++"
+ },
+ {
+  "repo": "redhat-et/ripwire",
+  "stars": 3000,
+  "number": 1194,
+  "title": "resolve: a go.work decides which copy of a duplicated Go module an import names (#999)",
+  "url": "https://github.com/redhat-et/ripwire/pull/1194",
+  "merged": false,
+  "date": "2026-12-31",
+  "language": "C / C++"
+ },
+ {
+  "repo": "redhat-et/ripwire",
+  "stars": 3000,
+  "number": 1198,
+  "title": "resolve: a Python call on a Protocol-typed receiver reaches the classes that satisfy it (#386)",
+  "url": "https://github.com/redhat-et/ripwire/pull/1198",
+  "merged": false,
+  "date": "2026-12-31",
+  "language": "C / C++"
+ },
+ {
+  "repo": "redhat-et/ripwire",
+  "stars": 3000,
+  "number": 1206,
+  "title": "test: random trees check that every call site ends in one census bucket (#1138)",
+  "url": "https://github.com/redhat-et/ripwire/pull/1206",
+  "merged": false,
+  "date": "2026-12-31",
+  "language": "Python"
+ },
+ {
+  "repo": "redhat-et/ripwire",
+  "stars": 3000,
+  "number": 1215,
+  "title": "bench: measure how far down the PageRank order is provably right (#147)",
+  "url": "https://github.com/redhat-et/ripwire/pull/1215",
+  "merged": false,
+  "date": "2027-01-01",
+  "language": "Python"
+ },
+ {
+  "repo": "redhat-et/ripwire",
+  "stars": 3000,
+  "number": 1217,
+  "title": "resolve: a Go send on a struct's channel reaches the function that receives from it (#547)",
+  "url": "https://github.com/redhat-et/ripwire/pull/1217",
+  "merged": false,
+  "date": "2027-01-01",
+  "language": "C / C++"
+ },
+ {
+  "repo": "redhat-et/ripwire",
+  "stars": 3000,
+  "number": 1219,
+  "title": "resolve: a Rust path names a crate by its library's name, not by its folder (#1214)",
+  "url": "https://github.com/redhat-et/ripwire/pull/1219",
+  "merged": false,
+  "date": "2027-01-01",
+  "language": "C / C++"
+ },
+ {
+  "repo": "redhat-et/ripwire",
+  "stars": 3000,
+  "number": 1220,
+  "title": "ingest: a JavaScript or TypeScript call by a literal key is a call to the method it names (#375)",
+  "url": "https://github.com/redhat-et/ripwire/pull/1220",
+  "merged": false,
+  "date": "2027-01-01",
+  "language": "C / C++"
+ },
+ {
+  "repo": "redhat-et/ripwire",
+  "stars": 3000,
+  "number": 1221,
+  "title": "ingest: one table of in-file test scopes instead of a walker per language (#356)",
+  "url": "https://github.com/redhat-et/ripwire/pull/1221",
+  "merged": false,
+  "date": "2027-01-01",
   "language": "C / C++"
  },
  {
