@@ -331,7 +331,7 @@
  },
  {
   "repo": "ggml-org/llama.cpp",
-  "stars": 141000,
+  "stars": 142000,
   "number": 33475,
   "title": "CUDA: add SIGMOID_BACK",
   "url": "https://github.com/ggml-org/llama.cpp/pull/33475",
@@ -895,8 +895,8 @@
   "number": 1184,
   "title": "deps: a PHP static call through a `use ... as` alias reaches the class it names (#552)",
   "url": "https://github.com/redhat-et/ripwire/pull/1184",
-  "merged": false,
-  "date": "2026-12-30",
+  "merged": true,
+  "date": "2027-01-01",
   "language": "C / C++"
  },
  {
@@ -905,8 +905,8 @@
   "number": 1194,
   "title": "resolve: a go.work decides which copy of a duplicated Go module an import names (#999)",
   "url": "https://github.com/redhat-et/ripwire/pull/1194",
-  "merged": false,
-  "date": "2026-12-31",
+  "merged": true,
+  "date": "2027-01-01",
   "language": "C / C++"
  },
  {
@@ -925,8 +925,8 @@
   "number": 1206,
   "title": "test: random trees check that every call site ends in one census bucket (#1138)",
   "url": "https://github.com/redhat-et/ripwire/pull/1206",
-  "merged": false,
-  "date": "2026-12-31",
+  "merged": true,
+  "date": "2027-01-01",
   "language": "Python"
  },
  {
@@ -935,7 +935,7 @@
   "number": 1215,
   "title": "bench: measure how far down the PageRank order is provably right (#147)",
   "url": "https://github.com/redhat-et/ripwire/pull/1215",
-  "merged": false,
+  "merged": true,
   "date": "2027-01-01",
   "language": "Python"
  },
@@ -975,6 +975,66 @@
   "number": 1221,
   "title": "ingest: one table of in-file test scopes instead of a walker per language (#356)",
   "url": "https://github.com/redhat-et/ripwire/pull/1221",
+  "merged": true,
+  "date": "2027-01-01",
+  "language": "C / C++"
+ },
+ {
+  "repo": "redhat-et/ripwire",
+  "stars": 3000,
+  "number": 1227,
+  "title": "resolve: a Rust call through a renamed use reaches the function it names (#445)",
+  "url": "https://github.com/redhat-et/ripwire/pull/1227",
+  "merged": false,
+  "date": "2027-01-01",
+  "language": "C / C++"
+ },
+ {
+  "repo": "redhat-et/ripwire",
+  "stars": 3000,
+  "number": 1228,
+  "title": "resolve: a Rust call through a renamed module reaches the item it names (#445)",
+  "url": "https://github.com/redhat-et/ripwire/pull/1228",
+  "merged": false,
+  "date": "2027-01-01",
+  "language": "C / C++"
+ },
+ {
+  "repo": "redhat-et/ripwire",
+  "stars": 3000,
+  "number": 1230,
+  "title": "notes: a partial clone's absent old version does not make a note stale (#1222)",
+  "url": "https://github.com/redhat-et/ripwire/pull/1230",
+  "merged": false,
+  "date": "2027-01-01",
+  "language": "C / C++"
+ },
+ {
+  "repo": "redhat-et/ripwire",
+  "stars": 3000,
+  "number": 1231,
+  "title": "quality: two whole-tree scans of --quality-delta run on the walk's workers (#1139)",
+  "url": "https://github.com/redhat-et/ripwire/pull/1231",
+  "merged": false,
+  "date": "2027-01-01",
+  "language": "C / C++"
+ },
+ {
+  "repo": "redhat-et/ripwire",
+  "stars": 3000,
+  "number": 1232,
+  "title": "deps: a C# static call through a `using R = Lib.Real;` alias reaches the class it names (#488)",
+  "url": "https://github.com/redhat-et/ripwire/pull/1232",
+  "merged": false,
+  "date": "2027-01-01",
+  "language": "C / C++"
+ },
+ {
+  "repo": "redhat-et/ripwire",
+  "stars": 3000,
+  "number": 1233,
+  "title": "index: a name in a Go const or type group spans its own lines (#1141)",
+  "url": "https://github.com/redhat-et/ripwire/pull/1233",
   "merged": false,
   "date": "2027-01-01",
   "language": "C / C++"
